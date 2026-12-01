@@ -1,4 +1,4 @@
-
+![Dashboard](Output.png)
 **Airline Safety Dashboard Generator**
 <br>Professional single-sheet Excel dashboard with charts, borders, and exact cell layout<br><br>
 
